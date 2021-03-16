@@ -1,0 +1,1 @@
+[Esta matriz nos ayuda para checar las pruebas hechas y de esta misma manera cuales con las coincidencias](file:///C:/Users/joel/Downloads/b740c93b-b10b-4231-8824-4a52a96db206.jpg)
