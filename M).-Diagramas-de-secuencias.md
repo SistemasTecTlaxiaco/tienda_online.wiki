@@ -1,0 +1,6 @@
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/016.png)
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/017.png)
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/018.png)
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/019.png)
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/020.png)
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/021.png)
