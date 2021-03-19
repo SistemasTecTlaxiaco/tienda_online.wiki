@@ -1,6 +1,0 @@
-![17](https://github.com/JulioCesar69/Proyecto-Software-PC-BOX/blob/main/Documentaci%C3%B3n/Proyecto%20Final-17.png)
-![18](https://github.com/JulioCesar69/Proyecto-Software-PC-BOX/blob/main/Documentaci%C3%B3n/Proyecto%20Final-18.png)
-![19](https://github.com/JulioCesar69/Proyecto-Software-PC-BOX/blob/main/Documentaci%C3%B3n/Proyecto%20Final-19.png)
-![20](https://github.com/JulioCesar69/Proyecto-Software-PC-BOX/blob/main/Documentaci%C3%B3n/Proyecto%20Final-20.png)
-![21](https://github.com/JulioCesar69/Proyecto-Software-PC-BOX/blob/main/Documentaci%C3%B3n/Proyecto%20Final-21.png)
-![22](https://github.com/JulioCesar69/Proyecto-Software-PC-BOX/blob/main/Documentaci%C3%B3n/Proyecto%20Final-22.png)
