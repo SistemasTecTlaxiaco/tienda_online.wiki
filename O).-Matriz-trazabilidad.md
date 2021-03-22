@@ -1,1 +1,2 @@
-[Esta matriz nos ayuda para checar las pruebas hechas y de esta misma manera cuales con las coincidencias](file:///C:/Users/joel/Downloads/b740c93b-b10b-4231-8824-4a52a96db206.jpg)
+Esta matriz nos ayuda para checar las pruebas hechas y de esta misma manera cuales con las coincidencias
+![](7be26d5b-4b8c-4877-8ede-af3aa3816ca3.jpg)
