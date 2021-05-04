@@ -1,1 +1,1 @@
-![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/ImgPack/002.png)
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/master/ImgPack/002.png)
