@@ -3,3 +3,7 @@ Dentro de este repositorio se podrá encontrar el proyecto de PC BOX el cual se 
 
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/main/logo.PNG)
+
+
+***
+## Intgrantes de equipo
