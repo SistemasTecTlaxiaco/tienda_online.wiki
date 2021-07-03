@@ -1,0 +1,6 @@
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Login.PNG)
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Plantilla%20admin.PNG)
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Rol.PNG)
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/FRol.PNG)
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Usuarios.PNG)
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/FUsuario.PNG)
