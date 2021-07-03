@@ -7,5 +7,5 @@ Unas de las más grandes ventajas para reducir la complejidad ciclomática son:
 •	Hacer más fácil la escalabilidad del proyecto
 
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Grafo.PNG)
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/P1.PNG)
-![](ImgPack/P2.PNG)
