@@ -20,6 +20,12 @@ Esta pregunta en específico, abarca dos puntos de vista diferentes tanto como p
 ### **¿Cómo valoraría que la pagina ha sido un éxito?**
 En primer lugar se vería reflejado según el incremento de ventas en relación a las visitas que recibe la página en un periodo de tiempo establecido. La propuesta de valor al cliente reflejaría inmediatamente su eficiencia al llevar a cabo la administración de los puntos acumulados por las cuentas de usuarios, al dejar una reseña o realizar una compra.
 
+# Resumen de la entrevista.
+Al finalizar la entrevista en cuestión, nos hemos planteado la siguiente pregunta en general.
+### ¿Esto representa lo que debe hacer el sitio Web?
+Absolutamente sí, estamos de acuerdo en que para expandir el negocio, es indispensable el recurso del internet, las redes sociales y los medios de comunicación. Hoy en día la mayoría de las negocios disponen de una página web para exponer sus productos, interactuar con los clientes, realizar ventas, pero muchas veces estas páginas van quedando obsoletas debido a que carecen de una propuesta de valor agregada al cliente que brinde ese extra, ese punto con el cual el cliente se sienta en completa armonía al interactuar con la página y que le brinde un ambiente de seguridad y confianza.
+Implementar este sistema, como todos los sistemas implica riesgos, por eso es necesario recopilar toda la información disponible para posteriormente clasificarla en requisitos funcionales o no funcionales.
+
 
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/wiki/ImgPack/005.png)
