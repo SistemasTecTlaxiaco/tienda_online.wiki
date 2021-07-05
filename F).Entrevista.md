@@ -1,4 +1,4 @@
-**Técnica de obtención de requisitos.**
+## **Técnica de obtención de requisitos.**
 La técnica elegida para la obtención de requerimientos fue la entrevista. La entrevista es una técnica de gran utilidad en la investigación cualitativa para recabar datos; se define como una conversación que se propone un fin determinado distinto al simple hecho de conversar. Es un instrumento técnico que adopta la forma de un diálogo coloquial.
 Se ha desarrollado una entrevista estructurada en la cual las preguntas se definen de antemano con un determinado orden para hacer más ágil el desarrollo de esta misma, así mismo también se le dio flexibilidad al entrevistado para plasmar comentarios y respuestas no previstas en la planificación.
 
@@ -7,7 +7,7 @@ A continuación, se plasma la lista de preguntas realizadas con sus respectivas 
 Desde el punto de vista del propietario para él será más fácil de promocionar sus productos, mantener al día los productos que tiene disponibles, con precios actualizados, al igual que facilita el proceso de compra para sus usuarios en especial por la pandemia que atravesamos.
 **¿Quiénes son los usuarios de la página?**
 La venta de accesorios de cómputo va dirigido a la mayoría de la población ya que los productos y servicios que se ofrecen, a todas aquellas personas que tengan algún equipo de cómputo o celular móvil.
-**¿Cuál es su expectativa de la usabilidad de la página del establecimiento?**
+## **¿Cuál es su expectativa de la usabilidad de la página del establecimiento?**
 La propietaria considera que lo primordial es que sea atractiva a la vista de los usuarios y que mantenga un orden para que el usuario sepa cómo realizar las compras, al igual que sea de fácil entendimiento para los usuarios es decir que sea intuitiva y que a él le permita tener sus pedidos claros y brindar una buena atención a sus clientes.
 **¿Existe alguna función en especial que crea importante considerar dentro de la página?**
 La función que en particular se quiere implementar es la parte de “puntos”, lo cual sería el valor agregado que tendría la página a desarrollar, como sabemos crear una página ya nos es suficiente para interesar a los usuarios, por tal motivo se tiene la idea de implementar el apartado de puntos que se obtendrán al ingresar diariamente a la página, realizar una compra o dejar alguna reseña, los cuales podrán ser canjeados al momento de una compra y así obtener un descuento.
