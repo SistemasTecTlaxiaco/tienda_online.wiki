@@ -1,4 +1,4 @@
-Requisitos de información 
+
 *  Gestión de usuarios. 
 *  Mantener actualizada la información sobre la mercancía. 
 *  Gestión de pedidos. 
