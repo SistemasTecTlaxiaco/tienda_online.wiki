@@ -8,7 +8,7 @@
 
 **DISEÑO Y DOCUMENTACIÓN DE UNA TIENDA ONLINE “PC BOX”**
 
-**Presenta: **
+**Presenta:**
 
 **Julio Cesar López Sanjuan	18620249**
 
@@ -25,7 +25,7 @@
 
 **Profesor:**
 
-**Ing. José Alfredo Román Cruz **
+**Ing. José Alfredo Román Cruz**
 
 
 
