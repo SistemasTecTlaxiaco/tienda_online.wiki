@@ -41,12 +41,18 @@ Una vez se termina de realizar la evaluación de los casos de prueba dentro de l
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr6.png)
 
 TestRail ofrece una gama de informes y métricas en tiempo real y los usuarios pueden generar informes resumidos que cubren proyectos, planes, hitos y ejecuciones, comparar resultados en múltiples configuraciones de pruebas y ejecuciones, rastrear cargas de trabajo del equipo, ejecutar informes de cobertura y trazabilidad para pruebas, requisitos y defectos, identificar pruebas fallidas.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tablaTR.PNG)
 
 ## Reporte de error
 Una vez que se detecta algún error, una falla dentro del sistema se debe de informar para que este se le encuentre una solución pronta y permita tener un proyecto de calidad y brindar al usuario una buena experiencia en el uso de nuestra página. En este caso en particular no se detecto como tal una falla que bloqueara del todo el proceso de Login, sin embargo, se identificó una irregularidad al momento de agregar el registro ya que dentro de la base de datos algunas contraseñas se encriptan y otras no, esta incidencia se asigna dentro de GitHub para que se verifique y solucione.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/TRR.png)
+
+## Reportes dentro de Test Rail
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/775ed70e3495ce61ce5c12f67998960c003f6e3d/ImgPack/Captura.PNG)
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/775ed70e3495ce61ce5c12f67998960c003f6e3d/ImgPack/reporte.PNG)
 
 
