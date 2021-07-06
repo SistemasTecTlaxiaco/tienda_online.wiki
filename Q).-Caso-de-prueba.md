@@ -23,21 +23,27 @@ Unas de las más grandes ventajas para reducir la complejidad ciclomática son:
 TestRail permite a los usuarios gestionar todos los proyectos de prueba, paquetes, secciones y casos en una sola ubicación. Los casos de prueba se pueden organizar en paquetes y jerarquías y los historiales de casos de prueba completos permiten el seguimiento de todos los cambios para garantizar la transparencia. Se pueden gestionar todos los detalles de casos de prueba, incluidos los requisitos previos, los pasos y los resultados esperados. Los casos de prueba se pueden seleccionar en función de varios filtros y los usuarios pueden ejecutar pruebas, registrar, agrupar, ordenar y filtrar resultados para enfocarse en consecuencias importantes.
 
 Dentro de Test Rail se crea una cuenta online en donde se podrá ir evaluando la funcionalidad del Login. Dentro de esta fase se define el nombre de la organización
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr1.PNG)
 
-Una vez dentro se agrega el proyecto, en esta sección se define la información, del proyecto y es importante definir que es una prueba de Login no general, de esta forma se lleva un mejor registro en caso de encontrar errores
+Una vez dentro se agrega el proyecto, en esta sección se define la información, del proyecto y es importante definir que es una prueba de Login no general, de esta forma se lleva un mejor registro en caso de encontrar errores.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr2.png)
 
 En la siguiente imagen se puede visualizar la creación de casos de prueba en donde se le asigna a cada una un identificador, título y opcionalmente podría ser una descripción, esto con el fin de identificar cada caso de prueba.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr3.png)
 
 Dentro de cada caso de prueba se debe modificar la prioridad, estimar la frecuencia que se espera, las referencias y el tipo de automatización, esto permitirá tener definidos algunos parámetros importantes para la puntuación final.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr4.png)
 
-Se evalúa cada caso, se define el estado de resultado, dentro de la ventana que se visualiza se ingresa el estado que se obtuvo cada caso, se define algún comentario que permita comprender la acción que realiza o si existiera algún error se puede escribir cual es el problema
+Se evalúa cada caso, se define el estado de resultado, dentro de la ventana que se visualiza se ingresa el estado que se obtuvo cada caso, se define algún comentario que permita comprender la acción que realiza o si existiera algún error se puede escribir cual es el problema.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr5.png)
 
 Una vez se termina de realizar la evaluación de los casos de prueba dentro de la pestaña de resultados podemos verificar en la gráfica el porcentaje de aceptación, esta grafica nos indica los casos aprobados, boqueados, advertencia de ejecución y fallas.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/tr6.png)
 
 TestRail ofrece una gama de informes y métricas en tiempo real y los usuarios pueden generar informes resumidos que cubren proyectos, planes, hitos y ejecuciones, comparar resultados en múltiples configuraciones de pruebas y ejecuciones, rastrear cargas de trabajo del equipo, ejecutar informes de cobertura y trazabilidad para pruebas, requisitos y defectos, identificar pruebas fallidas.
