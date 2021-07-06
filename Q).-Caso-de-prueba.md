@@ -7,15 +7,16 @@ Unas de las más grandes ventajas para reducir la complejidad ciclomática son:
 * Ver de forma rápida y global la calidad de tu aplicación
 * Hacer más fácil la escalabilidad del proyecto
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/Grafo.png)
+1. Ingresa a la página que de primera instancia visualiza el login.
+1. El usuario posee una cuenta.
+1. El usuario no tiene una cuenta
+1. Se registra para crear una cuenta.
+1. Validación de formulario de registro.
+1. Encripta contraseña y Registra en la base de datos.
+1. Rellena el formulario de inicio de sesión
+1. Valida el formulario inicio de sesión
+1. Consulta en la base de datos
+1. Ingresa al sitio (fin)
 
-***
 
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Grafo.PNG)
-***
-
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/P1.PNG)
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/P2.PNG)
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/P3.PNG)
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/P4.PNG)
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Graficas%20TR.PNG)
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Tabla%20TR.PNG)
