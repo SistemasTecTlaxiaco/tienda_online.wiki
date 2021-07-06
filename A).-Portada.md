@@ -7,18 +7,26 @@
 **FUNDAMENTOS DE INGENIERIA DE SOFTWARE**
 
 **DISEÑO Y DOCUMENTACIÓN DE UNA **
+
 **TIENDA ONLINE “PC BOX”**
 
 **Presenta: **
+
 **Julio Cesar López Sanjuan	18620249**
+
 **María Guadalupe Quiroz Gómez	18620036**
+
 **Joel Alonso Ramirez Bernardino 	18620047**
 		
 
 **Carrera:   Ingeniería en Sistemas Computacionales**
+
 **Semestre: 5to.**
+
 **Grupo: 5US**
+
 **Profesor:**
+
 **Ing. José Alfredo Román Cruz **
 
 
