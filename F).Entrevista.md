@@ -27,6 +27,3 @@ Absolutamente sí, estamos de acuerdo en que para expandir el negocio, es indisp
 Implementar este sistema, como todos los sistemas implica riesgos, por eso es necesario recopilar toda la información disponible para posteriormente clasificarla en requisitos funcionales o no funcionales.
 
 
-
-![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/wiki/ImgPack/005.png)
-![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/wiki/ImgPack/006.png)
