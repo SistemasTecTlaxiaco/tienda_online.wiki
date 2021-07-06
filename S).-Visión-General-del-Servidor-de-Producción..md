@@ -1,6 +1,7 @@
 ## Login
 El login es una parte fundamental de un sitio web ya que es donde los usurarios se registran, este formulario solicita el nombre de usuario y contraseña, al igual que tenemos los campos de recordar usuario para facilitar el ingreso a los usuarios, también tenemos la opción de cambiar contraseña si es que algún usuario la a olvidado, tenemos el botón con el cual iniciamos sesión.
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/775ed70e3495ce61ce5c12f67998960c003f6e3d/ImgPack/login.PNG)
 
 ## Plantilla Administrativa 
 Al iniciar sesión dentro del login que corresponde a la parte administrativa de primera instancia podremos encontrar el siguiente panel, donde se visualiza una barra principal con el nombre de la empresa, un icono de menú y un icono en donde se visualiza la información del usuario que ingreso.
