@@ -202,12 +202,10 @@ A continuación, se visualiza la siguiente ventana en donde se pueden crear los 
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/876b968671547c493b94dfb0c64feb95ca127fce/ImgPack/Reg%20Usuario.png)
 
 ***
-## Diagrama de clases
-
+## DIAGRAMA DE CLASES
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Software-PC-BOX/blob/wiki/ImgPack/015.png)
-
 ***
-## Diagrama de secuencia
+## DIAGRAMA DE SECUENCIA
 ## ESCENARIOS
 A continuación, se desglosan los escenarios que se pudieran presentar de acuerdo a los casos de uso, esto con fin de comprender de mejor manera la intención entre los objetos y como se debería de comportar el sistema en cada uno de los casos.
 ###  Escenario: Registrar
