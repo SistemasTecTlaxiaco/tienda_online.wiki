@@ -253,10 +253,13 @@ El administrador dispone de esta funcionalidad consistente en seleccionar el pro
 
 Dentro de este apartado podemos encontrar los datos que componen el diagrama relacional del cual el sitio hace uso para poder mantener la información en orden, el objetivo principal es identificar las entidades que forman parte del sistema, en primer lugar será necesario identificar todos los elementos presentes e información existente acerca del sitio, se identifican campos posibles a atributos junto con su tipo de dato y candidatos a llaves primarias y foráneas.
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/b8f45ea5ce292877a7551f965fba84c702971639/ImgPack/diagrama%20relacional.PNG)
+
 ***
 ## DIAGRAMA DE COMPONENTES
 Los diagramas de componentes se utilizan para visualizar la organización de los componentes del sistema y las relaciones de dependencia entre ellos, proporcionan una visión de alto nivel de los componentes de un sistema. Estos componentes pueden ser componentes de software, como una base de datos o una interfaz de usuario o bien componentes de hardware como una unidad de negocio, como es en este ejemplo.
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/b8f45ea5ce292877a7551f965fba84c702971639/ImgPack/diagrama%20de%20componentes.png)
 ***
 ## DIAGRAMA DE ESTADOS
 Se define como un modelo de comportamiento que consiste en acciones y estados o transiciones a otros estados, este diagrama proporciona un estado inicial y uno final, así como al menos un estado intermedio para cada objeto. El diagrama de estado permite, de este modo, representar el ciclo de vida completo de cualquier sistema, subsistema o componentes.
@@ -265,16 +268,20 @@ Se define como un modelo de comportamiento que consiste en acciones y estados o 
 
 A continuación, se establece el diagrama de estados del Usuario en el se muestran las acciones que deberá realizar dentro del sitio para lograr acceder al sitio. Se muestra tanto para usuarios potenciales, como para el usuario gestor.
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/b8f45ea5ce292877a7551f965fba84c702971639/ImgPack/diagrama%20de%20estados.png)
+
 ### Administrador 
 
 Se presenta en el siguiente diagrama de estado, las acciones que realizara el administrador desde la inicialización del sistema, dar de alta los productos, revisar los pedidos y realización de envíos.
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/b8f45ea5ce292877a7551f965fba84c702971639/ImgPack/diagrama%20de%20estadosAD.png)
 
 ***
 ## DIAGRAMA DE DESPLIEGUE
 
 Esta muestra la arquitectura de ejecución de un sistema, incluyendo nodos como entornos de ejecución de hardware o software, y el middleware que los conecta, los diagramas de despliegue se utilizan normalmente para visualizar el hardware y el software físico de un sistema. En el sistema que se esta desarrollando que es el sitio web, tenemos como componentes de servidor a PHP, HTML y como gestor de base de datos MySQL. Como componentes físicos para hacer posible la visualización del sitio tenemos el dispositivo del Administrador, dispositivo del Cliente y dispositivos de proveedores para realizar el abastecimiento del establecimiento.
 
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/b8f45ea5ce292877a7551f965fba84c702971639/ImgPack/diagrama%20de%20despliegue.png)
 ***
 ## MODELO VISTA CONTROLADOR
 Modelo-vista-controlador es un patrón de arquitectura de software, que separa los datos y principalmente lo que es la lógica de negocio de una aplicación de su representación y el módulo encargado de gestionar los eventos y las comunicaciones.
@@ -288,6 +295,14 @@ Contiene una representación de los datos que maneja el sistema, su lógica de n
 * Lleva un registro de las vistas y controladores del sistema.
 * Si estamos ante un modelo activo, notificará a las vistas los cambios que en los datos pueda producir un agente externo.
 
+### Las Vistas 
+Usualmente conocidas como interfaz de usuario, que compone la información que se envía al cliente y los mecanismos interacción con éste. presenta los datos del modelo es decir la información y lógica del negocio en un formato adecuado para que este interactúe. La vista sabe cómo acceder a los datos del modelo, pero no sabe qué significa esta información o qué puede hacer el usuario para manipularla, por tanto, requiere de dicho modelo para representar como salida, se encarga de:
+* Producir la visualización de las interfaces de usuario
+* Tienen un registro de su controlador asociado.
+* Pueden dar el servicio de actualizaciones con el fin de que sea invocado por el controlador o por el modelo.
+
+
+
 ### El Controlador 
 Es el intermediario entre el Modelo y la Vista, responde a eventos del usuario e invoca peticiones al modelo cuando se hace alguna solicitud sobre la información, es decir que gestiona el flujo de información entre ellos y las transformaciones para adaptar los datos a las necesidades de cada uno. Escucha los eventos desencadenados por la vista y ejecuta el procedimiento adecuado a estos eventos.  También puede enviar comandos a su vista asociada, si se solicita un cambio en la forma en que se presenta de modelo. Su función consiste en:
 * Recibe los eventos de entrada.
@@ -295,11 +310,7 @@ Es el intermediario entre el Modelo y la Vista, responde a eventos del usuario e
 * Responde a los mecanismos que puedan requerirse para implementar las necesidades de nuestra aplicación.
 * Contiene reglas de gestión de eventos. 
 
-### Las Vistas 
-Usualmente conocidas como interfaz de usuario, que compone la información que se envía al cliente y los mecanismos interacción con éste. presenta los datos del modelo es decir la información y lógica del negocio en un formato adecuado para que este interactúe. La vista sabe cómo acceder a los datos del modelo, pero no sabe qué significa esta información o qué puede hacer el usuario para manipularla, por tanto, requiere de dicho modelo para representar como salida, se encarga de:
-* Producir la visualización de las interfaces de usuario
-* Tienen un registro de su controlador asociado.
-* Pueden dar el servicio de actualizaciones con el fin de que sea invocado por el controlador o por el modelo.
+![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/b8f45ea5ce292877a7551f965fba84c702971639/ImgPack/mvc.png)
 
 
 ***
