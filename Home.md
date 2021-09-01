@@ -8,4 +8,4 @@ Dentro de este repositorio se podrá encontrar el proyecto de PC BOX el cual se 
 ***
 
 ## Link de la pagina
-[Link de la pagina](https://tiendapcbox.herokuapp.com/login)
+[PC BOX](https://tiendapcbox.herokuapp.com/login)
