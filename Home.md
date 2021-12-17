@@ -3,9 +3,13 @@ Dentro de este repositorio se podrá encontrar el proyecto de PC BOX el cual se 
 
 
 ***
-## Intgrantes de equipo
-![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/79e2714cdd641608eb46cf9ff0446fe1fb63bac6/ImgPack/Tabla%20integrantes,PNG )
-***
+## Integrantes de equipo
 
+ | **Nombre** | **Rol** | 
+  |------------|-----|
+  |M. Guadalupe Quiroz| Lider del Proyecto y Analista
+  |Julio Cesar Lopez Sanjuan |Programador Front End y Tester
+  |Joel Alonso Bernardino | Programador Back End
+ 
 ## Link de la pagina
 [PC BOX](https://tiendapcbox.herokuapp.com/login)
