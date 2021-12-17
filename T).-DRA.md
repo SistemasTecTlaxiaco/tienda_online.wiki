@@ -87,7 +87,7 @@ Las Vistas
 
 RESULTADO	
 
-CONCLUCION	
+CONCLUSION	
 
 ***
 # Tabla de Ilustraciones
