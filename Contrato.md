@@ -149,4 +149,5 @@ Las Partes acuerdan que, en caso de presentarse diferencias o disputas por virtu
 Cláusula trigésima primera. Encabezados.
 Los encabezados de las cláusulas utilizados en el presente contrato son meramente demostrativos, sirven para guiar sobre el contenido de las mismas. Bajo ninguna circunstancia se tomarán dichos encabezados como un texto explicativo, y mucho menos limitativo. 
 Leído que fue el presente contrato y enteradas las Partes del contenido y alcances de todas y cada una de las cláusulas del mismo, lo firman de común acuerdo en Heroica Cd. Tlaxiaco, Oaxaca a 11 de enero de 2021.
+
 ![](https://github.com/SistemasTecTlaxiaco/tienda_online/blob/wiki/img/firmas.PNG)
