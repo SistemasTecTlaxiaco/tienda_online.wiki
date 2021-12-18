@@ -13,4 +13,4 @@ Dentro de este repositorio se podrá encontrar el proyecto de PC BOX el cual se 
   |Joel Alonso Bernardino | Programador Back End
  
 ## Link de la pagina
-[PC BOX](https://tiendapcbox.herokuapp.com/login)
+[PC BOX](https://tiendapcbox.herokuapp.com)
